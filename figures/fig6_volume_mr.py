@@ -2,7 +2,7 @@
 
 a  Single-scan influence on volume ICC(A,1): with and without the one scan (BHSD v1; Seg-CQ500 v2, BLAST-CT, CQ500 DICOM pipeline)
 b  Leave-one-scan-out ICC(A,1) on raw and log-transformed volumes, log10(1 + V) (Seg-CQ500 v2; BHSD test v1)
-c  Bland-Altman differences in milliliters, v2 on the BHSD test set (96 scans), against the 50 mL width of the ENRICH window
+c  Bland-Altman differences in milliliters, v2 (post hoc) on the BHSD test set (96 scans), against the 50 mL width of the ENRICH window
 d  Intraparenchymal (IPH) volume at the 30 mL and 30-80 mL clinical thresholds (post hoc v3b vs reference IPH, QC-gated)
 All numbers are read from the analysis outputs (ncdata); values derived here are printed and checked against them.
 """
@@ -110,7 +110,7 @@ axB.set_yticks([]); axB.spines['left'].set_visible(False)
 axB.set_xlim(-0.05, 1.0); axB.set_xticks([0, 0.5, 1.0], ['0', '0.50', '1'])
 axB.set_xlabel('ICC(A,1) without one scan')
 grid(axB, 'x')
-ptitle(fig, axB, 'b', 'Single-scan influence is specific to the raw scale', sub='Points: each scan left out; bar: all scans', dx_mm=22.0)
+ptitle(fig, axB, 'b', 'Single-scan influence is larger on the raw scale', sub='Points: each scan left out; bar: all scans', dx_mm=22.0)
 
 # ======================================================================= c: Bland-Altman in mL, v2 on BHSD (96 scans)
 isq = np.array([c == QCID for c in k])
@@ -136,7 +136,7 @@ for v_, t in [(a2['LoA_hi'], f"{a2['LoA_hi']:+.1f}"), (a2['bias'], f"{a2['bias']
 span = round(a2['LoA_hi'], 1) - round(a2['LoA_lo'], 1)      # width of the limits as displayed (one decimal)
 axC.text(0.98, 0.035, f"95% limits span {span:.1f} mL;\nENRICH window (30–80 mL) spans 50 mL", transform=axC.transAxes, fontsize=7, ha='right', va='bottom',
          color=INK, linespacing=1.2, path_effects=halo(2.0), zorder=6)
-ptitle(fig, axC, 'c', 'v2 volume differences in milliliters', sub='BHSD test set, 96 scans; star: scan not HU-encoded', dx_mm=13.5)
+ptitle(fig, axC, 'c', 'v2 volume differences in milliliters', sub='BHSD test set, 96 scans; post hoc v2; star: scan not HU-encoded', dx_mm=13.5)
 print('c: bias %.2f, LoA %.2f to %.2f (span %.1f)' % (a2['bias'], a2['LoA_lo'], a2['LoA_hi'], span))
 
 # ======================================================================= d: IPH volume at clinical thresholds (post hoc v3b, QC-gated)

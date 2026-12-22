@@ -38,6 +38,11 @@ if [[ "$STEP" == analysis || "$STEP" == all ]]; then
   run split_extent
   run volume_robust
   run capacity_rubric_v2
+  run rev_heldout_volume                                # added in revision: BHSD volume agreement of every network, with its provenance
+  run rev_rubric_robustness                             # added in revision: joint threshold grid, values at which ratings change, construct ratings
+  if [[ -f "$ROOT/data/second_rating/independent_ratings.csv" ]]; then   # added in revision: agreement with the independent second rating
+    run rev_second_rater --ratings "$ROOT/data/second_rating/independent_ratings.csv"
+  fi
   run adjudication_sample
   if [[ -n "${SEGCQ500_ZIP:-}" ]]; then
     run segcq500_mask_check "$SEGCQ500_ZIP" "$ROOT/data/derived/segcq500_analyzed_ids.txt" "$ROOT/data/derived"

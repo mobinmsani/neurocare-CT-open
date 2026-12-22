@@ -1,0 +1,18 @@
+endpoint,primary,n_same,adequate,limited,none
+Any intracranial hemorrhage (scan level),adequate,162,162,0,0
+Hemorrhage subtype presence (5 subtypes),limited,162,0,162,0
+Hemorrhage localization (box level),limited,162,0,162,0
+Hemorrhage side,limited,162,0,162,0
+Voxel segmentation of hemorrhage,limited,162,0,162,0
+Total hemorrhage volume,limited,162,0,162,0
+"Compartment volume (intraparenchymal, epidural)",limited,162,0,162,0
+Volume change on serial or postoperative scans,none,162,0,0,162
+Perihematomal edema volume,limited,162,0,162,0
+Midline shift >5 mm (presence),limited,135,27,135,0
+Mass effect (presence),adequate,108,108,54,0
+Midline shift magnitude (mm),none,162,0,0,162
+Subdural hematoma thickness (mm),none,162,0,0,162
+"Basal cisterns, ventricles, herniation",limited,162,0,162,0
+Skull fracture (scan level),limited,162,0,162,0
+Fracture localization,none,162,0,0,162
+Outcome or added prognostic value,none,162,0,0,162

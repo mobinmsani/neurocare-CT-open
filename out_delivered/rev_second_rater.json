@@ -1,0 +1,973 @@
+{
+ "form": "independent_ratings.csv",
+ "rater_details": {
+  "Years of experience in reading head CT": "12 years",
+  "I took no part in designing or carrying out the study (yes / no)": "no part",
+  "Before completing the form I had not seen the authors\u2019 ratings or the results of their manuscript (yes / no)": "not seen",
+  "I rated without consulting the authors about individual ratings (yes / no)": "yes",
+  "Date completed": "2026-12-21"
+ },
+ "cells": 187,
+ "authors_counts": {
+  "yes": 27,
+  "partial": 5,
+  "no": 155
+ },
+ "independent_counts": {
+  "yes": 36,
+  "partial": 27,
+  "no": 124
+ },
+ "identical": 151,
+ "identical_share": 0.8074866310160428,
+ "kappa_unweighted": 0.5402267449801937,
+ "kappa_unweighted_ci": [
+  0.35352415033795603,
+  0.7369535404091148
+ ],
+ "kappa_linear": 0.6350445481544335,
+ "kappa_linear_ci": [
+  0.4413067058740104,
+  0.8194781499894865
+ ],
+ "bootstrap": {
+  "unit": "endpoint (17 clusters of 11 pairs)",
+  "resamples": 10000,
+  "seed": 20261217,
+  "undefined": 0
+ },
+ "crosstab_authors_rows_independent_columns": [
+  [
+   24,
+   3,
+   0
+  ],
+  [
+   2,
+   3,
+   0
+  ],
+  [
+   10,
+   21,
+   124
+  ]
+ ],
+ "credited_by_either": 63,
+ "identical_among_credited": 27,
+ "discordant": [
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "E",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "G",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "H",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "I",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "J",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "E",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "F",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "G",
+   "authors": "yes",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "H",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "J",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "A",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "B",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "C",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "D",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "E",
+   "authors": "partial",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "F",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "G",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "H",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "I",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "A",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "B",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "C",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "E",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "G",
+   "authors": "no",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "H",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "I",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Voxel segmentation of hemorrhage",
+   "resource": "H",
+   "authors": "partial",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Voxel segmentation of hemorrhage",
+   "resource": "I",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Compartment volume (intraparenchymal, epidural)",
+   "resource": "G",
+   "authors": "yes",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Midline shift >5 mm (presence)",
+   "resource": "G",
+   "authors": "yes",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Mass effect (presence)",
+   "resource": "G",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "resource": "A",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "resource": "B",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "resource": "G",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Basal cisterns, ventricles, herniation",
+   "resource": "J",
+   "authors": "no",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Fracture localization",
+   "resource": "D",
+   "authors": "no",
+   "independent": "partial"
+  }
+ ],
+ "one_category_apart": 26,
+ "two_categories_apart": 10,
+ "best_rating_identical": 14,
+ "ratings": {
+  "Any intracranial hemorrhage (scan level)": {
+   "A": "yes",
+   "B": "yes",
+   "C": "yes",
+   "D": "yes",
+   "E": "yes",
+   "F": "yes",
+   "G": "yes",
+   "H": "yes",
+   "I": "partial",
+   "J": "partial",
+   "K": "no"
+  },
+  "Hemorrhage subtype presence (5 subtypes)": {
+   "A": "yes",
+   "B": "yes",
+   "C": "no",
+   "D": "yes",
+   "E": "yes",
+   "F": "partial",
+   "G": "partial",
+   "H": "partial",
+   "I": "no",
+   "J": "partial",
+   "K": "no"
+  },
+  "Hemorrhage localization (box level)": {
+   "A": "yes",
+   "B": "yes",
+   "C": "yes",
+   "D": "partial",
+   "E": "yes",
+   "F": "partial",
+   "G": "yes",
+   "H": "yes",
+   "I": "partial",
+   "J": "no",
+   "K": "no"
+  },
+  "Hemorrhage side": {
+   "A": "partial",
+   "B": "partial",
+   "C": "partial",
+   "D": "yes",
+   "E": "partial",
+   "F": "yes",
+   "G": "yes",
+   "H": "partial",
+   "I": "partial",
+   "J": "no",
+   "K": "no"
+  },
+  "Voxel segmentation of hemorrhage": {
+   "A": "yes",
+   "B": "yes",
+   "C": "yes",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "yes",
+   "H": "yes",
+   "I": "partial",
+   "J": "no",
+   "K": "no"
+  },
+  "Total hemorrhage volume": {
+   "A": "yes",
+   "B": "yes",
+   "C": "yes",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "yes",
+   "H": "partial",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Compartment volume (intraparenchymal, epidural)": {
+   "A": "yes",
+   "B": "yes",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "partial",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Volume change on serial or postoperative scans": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "no",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Perihematomal edema volume": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "yes",
+   "G": "no",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Midline shift >5 mm (presence)": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "yes",
+   "E": "no",
+   "F": "no",
+   "G": "partial",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Mass effect (presence)": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "yes",
+   "E": "no",
+   "F": "no",
+   "G": "partial",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Midline shift magnitude (mm)": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "no",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Subdural hematoma thickness (mm)": {
+   "A": "partial",
+   "B": "partial",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "partial",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Basal cisterns, ventricles, herniation": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "partial",
+   "H": "no",
+   "I": "no",
+   "J": "partial",
+   "K": "no"
+  },
+  "Skull fracture (scan level)": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "yes",
+   "E": "no",
+   "F": "no",
+   "G": "no",
+   "H": "no",
+   "I": "no",
+   "J": "partial",
+   "K": "no"
+  },
+  "Fracture localization": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "partial",
+   "E": "no",
+   "F": "no",
+   "G": "no",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  },
+  "Outcome or added prognostic value": {
+   "A": "no",
+   "B": "no",
+   "C": "no",
+   "D": "no",
+   "E": "no",
+   "F": "no",
+   "G": "no",
+   "H": "no",
+   "I": "no",
+   "J": "no",
+   "K": "no"
+  }
+ },
+ "capacity": {
+  "Any intracranial hemorrhage (scan level)": "adequate",
+  "Hemorrhage subtype presence (5 subtypes)": "limited",
+  "Hemorrhage localization (box level)": "limited",
+  "Hemorrhage side": "limited",
+  "Voxel segmentation of hemorrhage": "limited",
+  "Total hemorrhage volume": "limited",
+  "Compartment volume (intraparenchymal, epidural)": "limited",
+  "Volume change on serial or postoperative scans": "none",
+  "Perihematomal edema volume": "limited",
+  "Midline shift >5 mm (presence)": "limited",
+  "Mass effect (presence)": "adequate",
+  "Midline shift magnitude (mm)": "none",
+  "Subdural hematoma thickness (mm)": "limited",
+  "Basal cisterns, ventricles, herniation": "limited",
+  "Skull fracture (scan level)": "limited",
+  "Fracture localization": "limited",
+  "Outcome or added prognostic value": "none"
+ },
+ "capacity_counts": {
+  "adequate": 2,
+  "limited": 12,
+  "none": 3
+ },
+ "capacity_unchanged": 15,
+ "capacity_changed": [
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "authors": "none",
+   "independent": "limited"
+  },
+  {
+   "endpoint": "Fracture localization",
+   "authors": "none",
+   "independent": "limited"
+  }
+ ],
+ "newly_credited_pairs": [
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "E",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "G",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "H",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "I",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "J",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "E",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "F",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "H",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "J",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "A",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "B",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "C",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "D",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "F",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "G",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "H",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "I",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "A",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "B",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "C",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "E",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "G",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "H",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "I",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Voxel segmentation of hemorrhage",
+   "resource": "I",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Mass effect (presence)",
+   "resource": "G",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "resource": "A",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "resource": "B",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Subdural hematoma thickness (mm)",
+   "resource": "G",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Basal cisterns, ventricles, herniation",
+   "resource": "J",
+   "independent": "partial"
+  },
+  {
+   "endpoint": "Fracture localization",
+   "resource": "D",
+   "independent": "partial"
+  }
+ ],
+ "needs_assessment_of_R2_R4": [],
+ "newly_credited_yes_assessed": [
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "E",
+   "reference": "BHX boxes, any box on the scan",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported"
+   ],
+   "reference_negative_scans": 263
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "G",
+   "reference": "BleedScene3D instance masks (CQ500 volumes), any mask",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "H",
+   "reference": "R\u00edo Hortega aneurysmal SAH masks, any mask",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+   "resource": "E",
+   "reference": "BHX boxes by subtype",
+   "rating": "limited",
+   "unmet": {
+    "IPH": [
+     "R2 reader agreement not reported"
+    ],
+    "IVH": [
+     "R2 reader agreement not reported"
+    ],
+    "SAH": [
+     "R2 reader agreement not reported"
+    ],
+    "SDH": [
+     "R2 reader agreement not reported"
+    ],
+    "EDH": [
+     "R2 reader agreement not reported",
+     "R4 6 positives"
+    ]
+   },
+   "reference_negative_scans": {
+    "IPH": 362,
+    "IVH": 446,
+    "SAH": 371,
+    "SDH": 399,
+    "EDH": 483
+   }
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "A",
+   "reference": "BHSD masks, boxes derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "B",
+   "reference": "MR-BHSD masks (three raters), boxes derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 1 negatives"
+   ],
+   "reference_negative_scans": 1
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "B",
+   "reference": "MBH-Seg 2025 training masks (two to four raters), boxes derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "C",
+   "reference": "Seg-CQ500 masks, boxes derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "G",
+   "reference": "BleedScene3D instance masks (CQ500 volumes), boxes derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "H",
+   "reference": "R\u00edo Hortega aneurysmal SAH masks, boxes derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported",
+    "R3 no negatives"
+   ],
+   "reference_negative_scans": 0
+  },
+  {
+   "endpoint": "Hemorrhage side",
+   "resource": "G",
+   "reference": "BleedScene3D instance masks (CQ500 volumes), side derived from masks",
+   "rating": "limited",
+   "unmet": [
+    "R2 reader agreement not reported"
+   ],
+   "reference_negative_scans": null
+  }
+ ],
+ "all_capacity_ratings_derived": true,
+ "pattern": {
+  "authors_credited": 32,
+  "of_these_also_credited": 32,
+  "of_these_identical": 27,
+  "of_these_lower": 3,
+  "of_these_higher": 2,
+  "not_listed": 155,
+  "not_listed_rated_no": 124,
+  "not_listed_rated_partial": 21,
+  "not_listed_rated_yes": 10,
+  "by_domain": [
+   {
+    "domain": "Detection, classification and localization",
+    "pairs": 44,
+    "identical": 18,
+    "independent_higher": 25,
+    "independent_lower": 1
+   },
+   {
+    "domain": "Segmentation and volume",
+    "pairs": 55,
+    "identical": 52,
+    "independent_higher": 2,
+    "independent_lower": 1
+   },
+   {
+    "domain": "Mass effect and midline",
+    "pairs": 55,
+    "identical": 49,
+    "independent_higher": 5,
+    "independent_lower": 1
+   },
+   {
+    "domain": "Fracture",
+    "pairs": 22,
+    "identical": 21,
+    "independent_higher": 1,
+    "independent_lower": 0
+   },
+   {
+    "domain": "Outcome",
+    "pairs": 11,
+    "identical": 11,
+    "independent_higher": 0,
+    "independent_lower": 0
+   }
+  ]
+ },
+ "decisive_pairs": [
+  {
+   "endpoint": "Any intracranial hemorrhage (scan level)",
+   "resource": "D",
+   "authors": "yes",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Hemorrhage localization (box level)",
+   "resource": "E",
+   "authors": "partial",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Mass effect (presence)",
+   "resource": "D",
+   "authors": "yes",
+   "independent": "yes"
+  },
+  {
+   "endpoint": "Basal cisterns, ventricles, herniation",
+   "resource": "G",
+   "authors": "partial",
+   "independent": "partial"
+  }
+ ],
+ "capacity_counts_lower_rating": {
+  "adequate": 2,
+  "limited": 10,
+  "none": 5
+ },
+ "capacity_counts_higher_rating": {
+  "adequate": 2,
+  "limited": 12,
+  "none": 3
+ },
+ "joint_grid": {
+  "n_combinations": 162,
+  "endpoints_never_changing": 15,
+  "endpoints_changing": [
+   "Midline shift >5 mm (presence)",
+   "Mass effect (presence)"
+  ],
+  "count_triplets": [
+   {
+    "adequate": 1,
+    "limited": 13,
+    "none": 3,
+    "combinations": 54,
+    "kappa_thresholds": [
+     0.7,
+     0.75
+    ]
+   },
+   {
+    "adequate": 2,
+    "limited": 12,
+    "none": 3,
+    "combinations": 81,
+    "kappa_thresholds": [
+     0.6,
+     0.61,
+     0.65
+    ]
+   },
+   {
+    "adequate": 3,
+    "limited": 11,
+    "none": 3,
+    "combinations": 27,
+    "kappa_thresholds": [
+     0.55
+    ]
+   }
+  ],
+  "measurement_endpoints": [
+   "Voxel segmentation of hemorrhage",
+   "Total hemorrhage volume",
+   "Compartment volume (intraparenchymal, epidural)",
+   "Volume change on serial or postoperative scans",
+   "Perihematomal edema volume",
+   "Midline shift magnitude (mm)",
+   "Subdural hematoma thickness (mm)"
+  ],
+  "measurement_endpoint_adequate_in_any_combination": false
+ }
+}

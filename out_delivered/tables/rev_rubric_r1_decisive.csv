@@ -1,0 +1,33 @@
+endpoint,resource,resource_name,r1,capacity,one_level_up,one_level_down,to_no,decisive
+Any intracranial hemorrhage (scan level),A,BHSD,yes,adequate,,adequate,adequate,False
+Any intracranial hemorrhage (scan level),B,MR-BHSD and training release (MBH-Seg 2025),yes,adequate,,adequate,adequate,False
+Any intracranial hemorrhage (scan level),C,Seg-CQ500,yes,adequate,,adequate,adequate,False
+Any intracranial hemorrhage (scan level),D,CQ500,yes,adequate,,limited,limited,True
+Any intracranial hemorrhage (scan level),F,PHE-SICH-CT-IDS,yes,adequate,,adequate,adequate,False
+Hemorrhage subtype presence (5 subtypes),A,BHSD,yes,limited,,limited,limited,False
+Hemorrhage subtype presence (5 subtypes),B,MR-BHSD and training release (MBH-Seg 2025),yes,limited,,limited,limited,False
+Hemorrhage subtype presence (5 subtypes),D,CQ500,yes,limited,,limited,limited,False
+Hemorrhage subtype presence (5 subtypes),G,BleedScene3D,yes,limited,,limited,limited,False
+Hemorrhage localization (box level),E,BHX,partial,limited,limited,none,none,True
+Hemorrhage side,D,CQ500,yes,limited,,limited,limited,False
+Hemorrhage side,F,PHE-SICH-CT-IDS,yes,limited,,limited,limited,False
+Voxel segmentation of hemorrhage,A,BHSD,yes,limited,,limited,limited,False
+Voxel segmentation of hemorrhage,B,MR-BHSD and training release (MBH-Seg 2025),yes,limited,,limited,limited,False
+Voxel segmentation of hemorrhage,C,Seg-CQ500,yes,limited,,limited,limited,False
+Voxel segmentation of hemorrhage,G,BleedScene3D,yes,limited,,limited,limited,False
+Voxel segmentation of hemorrhage,H,Río Hortega aneurysmal SAH,partial,limited,limited,limited,limited,False
+Total hemorrhage volume,A,BHSD,yes,limited,,limited,limited,False
+Total hemorrhage volume,B,MR-BHSD and training release (MBH-Seg 2025),yes,limited,,limited,limited,False
+Total hemorrhage volume,C,Seg-CQ500,yes,limited,,limited,limited,False
+Total hemorrhage volume,G,BleedScene3D,yes,limited,,limited,limited,False
+Total hemorrhage volume,H,Río Hortega aneurysmal SAH,partial,limited,limited,limited,limited,False
+"Compartment volume (intraparenchymal, epidural)",A,BHSD,yes,limited,,limited,limited,False
+"Compartment volume (intraparenchymal, epidural)",B,MR-BHSD and training release (MBH-Seg 2025),yes,limited,,limited,limited,False
+"Compartment volume (intraparenchymal, epidural)",G,BleedScene3D,yes,limited,,limited,limited,False
+Perihematomal edema volume,F,PHE-SICH-CT-IDS,yes,limited,,limited,none,False
+Midline shift >5 mm (presence),D,CQ500,yes,limited,,limited,limited,False
+Midline shift >5 mm (presence),G,BleedScene3D,yes,limited,,limited,limited,False
+Mass effect (presence),D,CQ500,yes,adequate,,limited,none,True
+"Basal cisterns, ventricles, herniation",G,BleedScene3D,partial,limited,limited,none,none,True
+Skull fracture (scan level),D,CQ500,yes,limited,,limited,limited,False
+Skull fracture (scan level),J,NeuroVision-CT,partial,limited,limited,limited,limited,False

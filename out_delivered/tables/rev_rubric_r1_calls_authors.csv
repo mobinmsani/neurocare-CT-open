@@ -1,0 +1,18 @@
+,A,B,C,D,E,F,G,H,I,J,K
+Any intracranial hemorrhage (scan level),yes,yes,yes,yes,no,yes,no,no,no,no,no
+Hemorrhage subtype presence (5 subtypes),yes,yes,no,yes,no,no,yes,no,no,no,no
+Hemorrhage localization (box level),no,no,no,no,partial,no,no,no,no,no,no
+Hemorrhage side,no,no,no,yes,no,yes,no,no,no,no,no
+Voxel segmentation of hemorrhage,yes,yes,yes,no,no,no,yes,partial,no,no,no
+Total hemorrhage volume,yes,yes,yes,no,no,no,yes,partial,no,no,no
+"Compartment volume (intraparenchymal, epidural)",yes,yes,no,no,no,no,yes,no,no,no,no
+Volume change on serial or postoperative scans,no,no,no,no,no,no,no,no,no,no,no
+Perihematomal edema volume,no,no,no,no,no,yes,no,no,no,no,no
+Midline shift >5 mm (presence),no,no,no,yes,no,no,yes,no,no,no,no
+Mass effect (presence),no,no,no,yes,no,no,no,no,no,no,no
+Midline shift magnitude (mm),no,no,no,no,no,no,no,no,no,no,no
+Subdural hematoma thickness (mm),no,no,no,no,no,no,no,no,no,no,no
+"Basal cisterns, ventricles, herniation",no,no,no,no,no,no,partial,no,no,no,no
+Skull fracture (scan level),no,no,no,yes,no,no,no,no,no,partial,no
+Fracture localization,no,no,no,no,no,no,no,no,no,no,no
+Outcome or added prognostic value,no,no,no,no,no,no,no,no,no,no,no

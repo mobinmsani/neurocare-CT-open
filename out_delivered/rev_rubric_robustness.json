@@ -1,0 +1,458 @@
+{
+ "joint_grid": {
+  "n_combinations": 162,
+  "endpoints_never_changing": 15,
+  "endpoints_changing": [
+   "Midline shift >5 mm (presence)",
+   "Mass effect (presence)"
+  ],
+  "count_triplets": [
+   {
+    "adequate": 1,
+    "limited": 11,
+    "none": 5,
+    "combinations": 54
+   },
+   {
+    "adequate": 2,
+    "limited": 10,
+    "none": 5,
+    "combinations": 81
+   },
+   {
+    "adequate": 3,
+    "limited": 9,
+    "none": 5,
+    "combinations": 27
+   }
+  ],
+  "adequate_range": [
+   1,
+   3
+  ],
+  "limited_range": [
+   9,
+   11
+  ],
+  "none_range": [
+   5,
+   5
+  ],
+  "by_kappa": {
+   "0.55": [
+    [
+     3,
+     9,
+     5
+    ]
+   ],
+   "0.6": [
+    [
+     2,
+     10,
+     5
+    ]
+   ],
+   "0.61": [
+    [
+     2,
+     10,
+     5
+    ]
+   ],
+   "0.65": [
+    [
+     2,
+     10,
+     5
+    ]
+   ],
+   "0.7": [
+    [
+     1,
+     11,
+     5
+    ]
+   ],
+   "0.75": [
+    [
+     1,
+     11,
+     5
+    ]
+   ]
+  },
+  "subtypes_by_kappa_binary": {
+   "0.55|25": [
+    "IPH, IVH, SAH"
+   ],
+   "0.55|35": [
+    "IPH, SAH"
+   ],
+   "0.55|50": [
+    "IPH, SAH"
+   ],
+   "0.6|25": [
+    "IPH, IVH, SAH"
+   ],
+   "0.6|35": [
+    "IPH, SAH"
+   ],
+   "0.6|50": [
+    "IPH, SAH"
+   ],
+   "0.61|25": [
+    "IPH, IVH, SAH"
+   ],
+   "0.61|35": [
+    "IPH, SAH"
+   ],
+   "0.61|50": [
+    "IPH, SAH"
+   ],
+   "0.65|25": [
+    "IPH, IVH"
+   ],
+   "0.65|35": [
+    "IPH"
+   ],
+   "0.65|50": [
+    "IPH"
+   ],
+   "0.7|25": [
+    "IPH"
+   ],
+   "0.7|35": [
+    "IPH"
+   ],
+   "0.7|50": [
+    "IPH"
+   ],
+   "0.75|25": [
+    "IPH"
+   ],
+   "0.75|35": [
+    "IPH"
+   ],
+   "0.75|50": [
+    "IPH"
+   ]
+  },
+  "measurement_endpoints": [
+   "Voxel segmentation of hemorrhage",
+   "Total hemorrhage volume",
+   "Compartment volume (intraparenchymal, epidural)",
+   "Volume change on serial or postoperative scans",
+   "Perihematomal edema volume",
+   "Midline shift magnitude (mm)",
+   "Subdural hematoma thickness (mm)"
+  ],
+  "measurement_endpoint_adequate_in_any_combination": false
+ },
+ "tipping_points": {
+  "n_below_adequate": 15,
+  "n_below_adequate_without_numeric_threshold": 8,
+  "endpoints_without_numeric_threshold": [
+   "Hemorrhage localization (box level)",
+   "Volume change on serial or postoperative scans",
+   "Perihematomal edema volume",
+   "Midline shift magnitude (mm)",
+   "Subdural hematoma thickness (mm)",
+   "Basal cisterns, ventricles, herniation",
+   "Fracture localization",
+   "Outcome or added prognostic value"
+  ],
+  "endpoints_with_numeric_threshold": [
+   "Hemorrhage subtype presence (5 subtypes)",
+   "Hemorrhage side",
+   "Voxel segmentation of hemorrhage",
+   "Total hemorrhage volume",
+   "Compartment volume (intraparenchymal, epidural)",
+   "Midline shift >5 mm (presence)",
+   "Skull fracture (scan level)"
+  ],
+  "rows": [
+   {
+    "endpoint": "Any intracranial hemorrhage (scan level)",
+    "type": "binary",
+    "primary": "adequate",
+    "depends_on_threshold": true,
+    "reference": "CQ500 reader labels",
+    "reason": "every criterion met",
+    "condition": "limited only with a kappa threshold above 0.783 or a binary minimum above 205",
+    "k_needed": 0.7827,
+    "b_needed": 205
+   },
+   {
+    "endpoint": "Hemorrhage subtype presence (5 subtypes)",
+    "type": "binary_subtype",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "CQ500 reader labels",
+    "reason": "adequate only if all five subtypes qualify",
+    "k_needed": 0.5418,
+    "b_needed": 13,
+    "detail": "IPH: kappa 0.775, 134 positives; IVH: kappa 0.696, 28 positives; SAH: kappa 0.638, 60 positives; SDH: kappa 0.542, 53 positives; EDH: kappa 0.615, 13 positives",
+    "condition": "adequate only with a kappa threshold of 0.542 or lower and a binary minimum of 13 scans or fewer",
+    "subtype_thresholds": {
+     "IPH": {
+      "kappa": 0.7746,
+      "positives": 134
+     },
+     "IVH": {
+      "kappa": 0.6962,
+      "positives": 28
+     },
+     "SAH": {
+      "kappa": 0.6382,
+      "positives": 60
+     },
+     "SDH": {
+      "kappa": 0.5418,
+      "positives": 53
+     },
+     "EDH": {
+      "kappa": 0.6145,
+      "positives": 13
+     }
+    }
+   },
+   {
+    "endpoint": "Hemorrhage localization (box level)",
+    "type": "binary",
+    "primary": "limited",
+    "depends_on_threshold": false,
+    "reason": "BHX boxes on CQ500: R1 construct partial, R2 reader agreement not reported",
+    "condition": "none: every unmet criterion is categorical"
+   },
+   {
+    "endpoint": "Hemorrhage side",
+    "type": "side",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "CQ500 reader labels",
+    "reason": "R2 kappa among hemorrhage-positive scans 0.543 < 0.61",
+    "condition": "adequate only with a kappa threshold of 0.543 or lower",
+    "k_needed": 0.542847316218075
+   },
+   {
+    "endpoint": "Voxel segmentation of hemorrhage",
+    "type": "segmentation",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "MR-BHSD masks (three raters)",
+    "reason": "R3 no negatives",
+    "condition": "adequate only with a binary minimum of 1 or fewer and a measurement minimum of 42 or fewer",
+    "b_needed": 1,
+    "c_needed": 42
+   },
+   {
+    "endpoint": "Total hemorrhage volume",
+    "type": "segmentation",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "MR-BHSD masks (three raters)",
+    "reason": "R3 no negatives",
+    "condition": "adequate only with a binary minimum of 1 or fewer and a measurement minimum of 42 or fewer",
+    "b_needed": 1,
+    "c_needed": 42
+   },
+   {
+    "endpoint": "Compartment volume (intraparenchymal, epidural)",
+    "type": "continuous_threshold",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "MBH-Seg 2025 training class masks (two to four raters)",
+    "reason": "R3 IPH >=30 mL (ICH score, MISTIE III): 34 cases; IPH 30-80 mL (ENRICH): 29 cases; EDH >30 mL (evacuation): 2 cases; R4 EDH 23 measured cases",
+    "condition": "adequate only with a measurement minimum of 23 or fewer and a threshold coverage of 2 or fewer",
+    "c_needed": 23,
+    "t_needed": 2
+   },
+   {
+    "endpoint": "Volume change on serial or postoperative scans",
+    "type": "continuous_threshold",
+    "primary": "none",
+    "depends_on_threshold": false,
+    "reason": "no open reference measures the endpoint (R1)",
+    "condition": "none: no numeric threshold enters the rating"
+   },
+   {
+    "endpoint": "Perihematomal edema volume",
+    "type": "continuous",
+    "primary": "limited",
+    "depends_on_threshold": false,
+    "reason": "PHE-SICH-CT-IDS edema masks: R2 one annotation per case",
+    "condition": "none: every unmet criterion is categorical"
+   },
+   {
+    "endpoint": "Midline shift >5 mm (presence)",
+    "type": "binary",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "CQ500 reader labels",
+    "reason": "R2 kappa 0.595 < 0.61",
+    "condition": "adequate only with a kappa threshold of 0.595 or lower",
+    "k_needed": 0.5954
+   },
+   {
+    "endpoint": "Mass effect (presence)",
+    "type": "binary",
+    "primary": "adequate",
+    "depends_on_threshold": true,
+    "reference": "CQ500 reader labels",
+    "reason": "every criterion met",
+    "condition": "limited only with a kappa threshold above 0.670 or a binary minimum above 127",
+    "k_needed": 0.6698,
+    "b_needed": 127
+   },
+   {
+    "endpoint": "Midline shift magnitude (mm)",
+    "type": "continuous_threshold",
+    "primary": "none",
+    "depends_on_threshold": false,
+    "reason": "no open reference measures the endpoint (R1)",
+    "condition": "none: no numeric threshold enters the rating"
+   },
+   {
+    "endpoint": "Subdural hematoma thickness (mm)",
+    "type": "continuous_threshold",
+    "primary": "none",
+    "depends_on_threshold": false,
+    "reason": "no open reference measures the endpoint (R1)",
+    "condition": "none: no numeric threshold enters the rating"
+   },
+   {
+    "endpoint": "Basal cisterns, ventricles, herniation",
+    "type": "binary",
+    "primary": "limited",
+    "depends_on_threshold": false,
+    "reason": "BleedScene3D ventricle masks and asymmetry relation (CQ500 volumes): R1 construct partial, R2 reader agreement not reported",
+    "condition": "none: every unmet criterion is categorical"
+   },
+   {
+    "endpoint": "Skull fracture (scan level)",
+    "type": "binary",
+    "primary": "limited",
+    "depends_on_threshold": true,
+    "reference": "CQ500 reader labels",
+    "reason": "R2 kappa 0.437 < 0.61",
+    "condition": "adequate only with a kappa threshold of 0.437 or lower",
+    "k_needed": 0.4367
+   },
+   {
+    "endpoint": "Fracture localization",
+    "type": "binary",
+    "primary": "none",
+    "depends_on_threshold": false,
+    "reason": "no open reference measures the endpoint (R1)",
+    "condition": "none: no numeric threshold enters the rating"
+   },
+   {
+    "endpoint": "Outcome or added prognostic value",
+    "type": "binary",
+    "primary": "none",
+    "depends_on_threshold": false,
+    "reason": "no open reference measures the endpoint (R1)",
+    "condition": "none: no numeric threshold enters the rating"
+   }
+  ]
+ },
+ "construct_calls": {
+  "reference_level_pairs": 34,
+  "resource_level_pairs": 32,
+  "yes": 27,
+  "partial": 5,
+  "cells": 187,
+  "no_cells": 155,
+  "best_r1_by_endpoint": {
+   "Any intracranial hemorrhage (scan level)": "yes",
+   "Hemorrhage subtype presence (5 subtypes)": "yes",
+   "Hemorrhage localization (box level)": "partial",
+   "Hemorrhage side": "yes",
+   "Voxel segmentation of hemorrhage": "yes",
+   "Total hemorrhage volume": "yes",
+   "Compartment volume (intraparenchymal, epidural)": "yes",
+   "Volume change on serial or postoperative scans": "no",
+   "Perihematomal edema volume": "yes",
+   "Midline shift >5 mm (presence)": "yes",
+   "Mass effect (presence)": "yes",
+   "Midline shift magnitude (mm)": "no",
+   "Subdural hematoma thickness (mm)": "no",
+   "Basal cisterns, ventricles, herniation": "partial",
+   "Skull fracture (scan level)": "yes",
+   "Fracture localization": "no",
+   "Outcome or added prognostic value": "no"
+  },
+  "best_counts": {
+   "yes": 10,
+   "partial": 2,
+   "no": 5
+  },
+  "all_partial_to_yes": {
+   "adequate": 2,
+   "limited": 10,
+   "none": 5
+  },
+  "all_partial_to_no": {
+   "adequate": 2,
+   "limited": 8,
+   "none": 7
+  },
+  "changed_all_partial_to_no": [
+   "Hemorrhage localization (box level)",
+   "Basal cisterns, ventricles, herniation"
+  ],
+  "decisive_pairs": [
+   {
+    "endpoint": "Any intracranial hemorrhage (scan level)",
+    "resource": "D",
+    "r1": "yes",
+    "one_level_up": "",
+    "one_level_down": "limited"
+   },
+   {
+    "endpoint": "Hemorrhage localization (box level)",
+    "resource": "E",
+    "r1": "partial",
+    "one_level_up": "limited",
+    "one_level_down": "none"
+   },
+   {
+    "endpoint": "Mass effect (presence)",
+    "resource": "D",
+    "r1": "yes",
+    "one_level_up": "",
+    "one_level_down": "limited"
+   },
+   {
+    "endpoint": "Basal cisterns, ventricles, herniation",
+    "resource": "G",
+    "r1": "partial",
+    "one_level_up": "limited",
+    "one_level_down": "none"
+   }
+  ],
+  "n_decisive": 4,
+  "none_endpoints": [
+   "Volume change on serial or postoperative scans",
+   "Midline shift magnitude (mm)",
+   "Subdural hematoma thickness (mm)",
+   "Fracture localization",
+   "Outcome or added prognostic value"
+  ],
+  "none_cells": 55,
+  "no_raised_to_partial": {
+   "pairs": 155,
+   "capacity_changed": 55,
+   "changed_to": "limited",
+   "capacity_unchanged": 100,
+   "endpoints_changed": [
+    "Volume change on serial or postoperative scans",
+    "Midline shift magnitude (mm)",
+    "Subdural hematoma thickness (mm)",
+    "Fracture localization",
+    "Outcome or added prognostic value"
+   ]
+  }
+ }
+}

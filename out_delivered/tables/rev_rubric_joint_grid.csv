@@ -1,0 +1,163 @@
+kappa,binary_min,measurement_min,threshold_coverage,adequate,limited,none,subtypes_adequate,Any intracranial hemorrhage (scan level),Hemorrhage subtype presence (5 subtypes),Hemorrhage localization (box level),Hemorrhage side,Voxel segmentation of hemorrhage,Total hemorrhage volume,"Compartment volume (intraparenchymal, epidural)",Volume change on serial or postoperative scans,Perihematomal edema volume,Midline shift >5 mm (presence),Mass effect (presence),Midline shift magnitude (mm),Subdural hematoma thickness (mm),"Basal cisterns, ventricles, herniation",Skull fracture (scan level),Fracture localization,Outcome or added prognostic value
+0.55,25,50,25,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,50,35,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,50,50,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,100,25,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,100,35,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,100,50,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,200,25,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,200,35,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,25,200,50,3,9,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,50,25,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,50,35,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,50,50,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,100,25,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,100,35,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,100,50,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,200,25,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,200,35,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,35,200,50,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,50,25,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,50,35,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,50,50,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,100,25,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,100,35,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,100,50,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,200,25,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,200,35,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.55,50,200,50,3,9,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,adequate,adequate,none,none,limited,limited,none,none
+0.6,25,50,25,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,50,35,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,50,50,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,100,25,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,100,35,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,100,50,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,200,25,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,200,35,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,25,200,50,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,50,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,50,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,50,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,100,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,100,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,100,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,200,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,200,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,35,200,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,50,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,50,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,50,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,100,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,100,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,100,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,200,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,200,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.6,50,200,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,50,25,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,50,35,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,50,50,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,100,25,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,100,35,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,100,50,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,200,25,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,200,35,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,25,200,50,2,10,5,"IPH, IVH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,50,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,50,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,50,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,100,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,100,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,100,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,200,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,200,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,35,200,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,50,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,50,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,50,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,100,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,100,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,100,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,200,25,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,200,35,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.61,50,200,50,2,10,5,"IPH, SAH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,50,25,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,50,35,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,50,50,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,100,25,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,100,35,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,100,50,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,200,25,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,200,35,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,25,200,50,2,10,5,"IPH, IVH",adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,50,25,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,50,35,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,50,50,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,100,25,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,100,35,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,100,50,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,200,25,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,200,35,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,35,200,50,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,50,25,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,50,35,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,50,50,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,100,25,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,100,35,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,100,50,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,200,25,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,200,35,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.65,50,200,50,2,10,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,adequate,none,none,limited,limited,none,none
+0.7,25,50,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,50,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,50,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,100,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,100,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,100,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,200,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,200,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,25,200,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,50,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,50,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,50,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,100,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,100,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,100,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,200,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,200,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,35,200,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,50,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,50,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,50,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,100,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,100,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,100,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,200,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,200,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.7,50,200,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,50,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,50,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,50,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,100,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,100,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,100,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,200,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,200,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,25,200,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,50,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,50,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,50,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,100,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,100,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,100,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,200,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,200,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,35,200,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,50,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,50,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,50,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,100,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,100,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,100,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,200,25,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,200,35,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none
+0.75,50,200,50,1,11,5,IPH,adequate,limited,limited,limited,limited,limited,limited,none,limited,limited,limited,none,none,limited,limited,none,none

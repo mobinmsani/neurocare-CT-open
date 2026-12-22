@@ -1,0 +1,18 @@
+endpoint,A,B,C,D,E,F,G,H,I,J,K,comment
+Any intracranial hemorrhage (scan level),Y,Y,Y,Y,Y,Y,Y,Y,P,P,N,E links boxes by scan ID. F records hemorrhage side and H marks SAH. Either finding confirms blood on that scan. I and J label single images.
+Hemorrhage subtype presence (5 subtypes),Y,Y,N,Y,Y,P,P,P,N,P,N,"C and I pool subtypes. Both SDH labels in E count as SDH. F identifies basal ganglia bleeds, H marks SAH and J labels intracerebral bleeds per image. G may tag two alternative diagnoses."
+Hemorrhage localization (box level),Y,Y,Y,P,Y,P,Y,Y,P,N,N,"A–C, G and H yield boxes from mask boundaries. D gives only the side. F boxes include surrounding edema. I yields boxes on selected slices only."
+Hemorrhage side,P,P,P,Y,P,Y,Y,P,P,N,N,"D and F specify side. G marks the bleed and the midline. A–C, E, H and I require an estimated midline. I covers selected slices only."
+Voxel segmentation of hemorrhage,Y,Y,Y,N,N,N,Y,Y,P,N,N,E boxes do not trace blood boundaries. F outlines edema. H traces SAH in 3D. I provides 2D contours on selected slices only.
+Total hemorrhage volume,Y,Y,Y,N,N,N,Y,P,N,N,N,"A–C and G give total mL from voxel count and spacing. H measures SAH, with coverage of other blood unspecified. E boxes and I slices cannot establish a scan total."
+"Compartment volume (intraparenchymal, epidural)",Y,Y,N,N,N,N,P,N,N,N,N,A and B separate IPH and EDH voxels. C pools blood. E boxes include adjacent tissue. G can assign several subtypes to one mask without separating their volumes.
+Volume change on serial or postoperative scans,N,N,N,N,N,N,N,N,N,N,N,No dataset links blood measurements at two time points. B has repeat readings of one scan. E has several series from one examination.
+Perihematomal edema volume,N,N,N,N,N,Y,N,N,N,N,N,F provides 3D edema masks with voxel spacing. The blood masks in the other datasets do not define the surrounding edema.
+Midline shift >5 mm (presence),N,N,N,Y,N,N,P,N,N,N,N,D applies the strict >5 mm threshold. G records shift without specifying whether it exceeds 5 mm.
+Mass effect (presence),N,N,N,Y,N,N,P,N,N,N,N,"D labels mass effect directly. G records shift and bleed-related ventricular asymmetry, which capture only some forms of mass effect."
+Midline shift magnitude (mm),N,N,N,N,N,N,N,N,N,N,N,"D gives a threshold result. G marks the midline and records shift, but supplies neither the distance nor both landmarks needed to measure it."
+Subdural hematoma thickness (mm),P,P,N,N,N,N,P,N,N,N,N,"A and B outline SDH, but thickness depends on the measurement plane and direction. G may also merge SDH with other blood. E box dimensions cannot establish thickness."
+"Basal cisterns, ventricles, herniation",N,N,N,N,N,N,P,N,N,P,N,G describes the ventricles. J labels hydrocephalus per image. Neither covers cisterns or herniation. D pools several signs under mass effect.
+Skull fracture (scan level),N,N,N,Y,N,N,N,N,N,P,N,D records fractures per scan. J labels individual images. K models artificial skull defects and supplies no clinical fracture label.
+Fracture localization,N,N,N,P,N,N,N,N,N,N,N,D flags calvarial involvement without marking the fracture site. J has no coordinates. K locates a simulated defect.
+Outcome or added prognostic value,N,N,N,N,N,N,N,N,N,N,N,"Ma et al. discuss expansion, but F’s released MedInfo file omits it. H provides masks without linked outcomes. Imaging signs alone cannot establish an outcome."

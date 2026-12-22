@@ -1,0 +1,15 @@
+volume,network,status,cohort,n,ICC,ICC_lo,ICC_hi,bias_ml,LoA_lo_ml,LoA_hi_ml,LoA_width_ml,ref_ge30,misclassified_30ml,kappa_30ml,agree_3cat,kappa_3cat
+total hemorrhage,v1,prespecified,all 96,96,0.054,-0.014,0.937,10.72,-267.9,289.3,557.2,36,11,0.75,84,0.75
+total hemorrhage,v1,prespecified,QC-accepted 95,95,0.91,0.855,0.945,-3.72,-30.6,23.1,53.7,36,10,0.77,84,0.76
+total hemorrhage,v2-PM,prespecified,all 96,96,0.738,0.582,0.852,-9.03,-51.3,33.3,84.6,36,18,0.57,77,0.57
+total hemorrhage,v2-PM,prespecified,QC-accepted 95,95,0.745,0.587,0.857,-9.55,-50.9,31.8,82.7,36,17,0.59,77,0.59
+total hemorrhage,v2,post hoc,all 96,96,0.858,0.762,0.925,-1.29,-36.7,34.1,70.9,36,12,0.73,83,0.73
+total hemorrhage,v2,post hoc,QC-accepted 95,95,0.869,0.775,0.934,-1.84,-35.8,32.1,68.0,36,11,0.75,83,0.75
+total hemorrhage,v3 (any class),prespecified,all 96,96,0.152,-0.008,0.822,-3.22,-147.4,141.0,288.3,36,16,0.62,76,0.56
+total hemorrhage,v3 (any class),prespecified,QC-accepted 95,95,0.709,0.54,0.856,-10.4,-52.8,32.0,84.8,36,15,0.64,76,0.57
+total hemorrhage,v3b (any class),post hoc,all 96,96,0.36,0.08,0.939,6.65,-101.6,114.9,216.4,36,12,0.73,81,0.7
+total hemorrhage,v3b (any class),post hoc,QC-accepted 95,95,0.897,0.811,0.949,1.23,-28.9,31.4,60.4,36,11,0.75,81,0.72
+intraparenchymal,v3,prespecified,all 96,96,0.469,0.166,0.929,3.89,-52.3,60.0,112.3,16,10,0.66,84,0.6
+intraparenchymal,v3,prespecified,QC-accepted 95,95,0.879,0.786,0.94,1.17,-19.5,21.8,41.3,16,9,0.69,84,0.62
+intraparenchymal,v3b,post hoc,all 96,96,0.22,0.039,0.918,5.61,-89.7,100.9,190.7,16,11,0.6,82,0.5
+intraparenchymal,v3b,post hoc,QC-accepted 95,95,0.867,0.771,0.931,0.77,-21.0,22.5,43.5,16,10,0.62,82,0.52

@@ -30,4 +30,6 @@ creators under their licenses (see `THIRD_PARTY_NOTICES.md` and the Data availab
   (`analysis/bhx_scan_labels.py`; BHX v1.1, CC BY-SA 4.0).
 - `derived/`  model-free measurements of the released Seg-CQ500 masks (`analysis/segcq500_mask_check.py`,
   `analysis/segcq500_mask_hist.py`; the list of the 43 analyzed scans is `segcq500_analyzed_ids.txt`).
+- `second_rating/`  the form of the independent second rating of criterion R1 of the rubric, the returned ratings and the rater's
+  statements (`second_rating/README.md`); added in version 1.1.0.
 - `catalogue/`  the catalogue of 27 head CT resources with hemorrhage- or fracture-related references (access tier, license, reference type and use in the study; `catalogue.json`) and the access-tier definitions (`access_tiers.json`).

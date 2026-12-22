@@ -137,7 +137,7 @@ ax.annotate('', xy=(XP - 0.15, prow['edema'] + 2.45), xytext=(xs_, prow['edema']
 # evaluation settings
 SETS = [('I', 'Internal test', [f'BHSD test, {n_test} scans', 'voxel masks', 'unit: scan']),
         ('T', 'Transfer (not blind)', [f'MR-BHSD, {n_mr - n_mr_ex} scans', f'Seg-CQ500, {n_seg - n_seg_ex} scans', 'partly used in development']),
-        ('E', 'External, frozen', [f'CQ500, {n_cq - n_cq_ex} scans', f'BHX boxes, {n_bhx} scans', 'locked before labels joined']),
+        ('E', 'External, frozen', [f'CQ500, {n_cq - n_cq_ex} scans', f'BHX boxes, {n_bhx} scans', 'locked (v3b: post hoc)']),
         ('P', 'Patient cohort', [f'side, {phe_uni} patients', 'edema, 37 held out', 'one site; unit: patient'])]
 SH = 16.6
 ys0, ys1 = y0 - 1.0, card_y['PHE-SICH-CT-IDS'] + CH - SH
@@ -155,7 +155,7 @@ rbox(ax, XL, yr, 179.5 - XL, RH, fc=CAPBG, ec=CAP['adequate'], lw=LW, r=1.2, z=2
 txt(ax, XL + 2.0, yr + 3.0, 'Model-free rating of validation capacity (Fig. 2)', bold=True, color=CAP['adequate'])
 txt(ax, XL + 2.0, yr + 7.0, f"For each of {n_end} endpoints, the best open reference is rated on construct (R1), reliability (R2), spectrum (R3) and precision (R4),", color=INK)
 txt(ax, XL + 2.0, yr + 10.3, "with thresholds set by endpoint type; applicability is then judged by the training source of the model to be validated.", color=INK)
-txt(ax, XL + 2.0, yr + 13.6, "BleedScene3D, released after the probe analyses, and the MBH-Seg 2025 training release, which contains the probes' training scans, enter only this rating.", color=INK)
+txt(ax, XL + 2.0, yr + 13.6, "BleedScene3D, released after the probe analyses, and the MBH-Seg 2025 training release, with the probes' training scans, are not evaluated with models.", color=INK)
 ynote = yr + RH + 3.4
 txt(ax, XL, ynote, f"{LS_['released_pairs'] - LS_['unusable_pairs']} of {LS_['released_pairs']} released image–reference pairs analyzed. "
     "Filled letters: the setting in which a resource was the reference or a model was evaluated.", color=INK2)
